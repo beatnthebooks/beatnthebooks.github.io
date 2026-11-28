@@ -8834,14 +8834,14 @@
     "ts": "2026-11-17T20:38"
    },
    "last": {
-    "dec": 3.8005,
-    "edge": -3.0,
+    "dec": 3.7126,
+    "edge": -4.7,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 25.0
+     "book": "Polymarket",
+     "cents": 26.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -8897,6 +8897,43 @@
     "units": 0.25,
     "why": [
      "our model gives them 36% to win, the market 29%"
+    ]
+   }
+  },
+  "total|under|47.5": {
+   "first": {
+    "dec": 1.8632,
+    "edge": 3.3,
+    "point": 47.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.9
+    },
+    "ts": "2026-11-28T13:11"
+   },
+   "last": {
+    "dec": 1.8632,
+    "edge": 3.3,
+    "point": 47.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.9
+    },
+    "ts": "2026-11-28T13:11"
+   },
+   "pick": {
+    "edgeFrom": "roof",
+    "mk": "total",
+    "point": 47.5,
+    "side": "under",
+    "src": [
+     "roof"
+    ],
+    "suggested": false,
+    "text": "Under 47.5",
+    "units": 0.5,
+    "why": [
+     "18 mph wind forecast, only if the roof is open"
     ]
    }
   }
@@ -9343,14 +9380,14 @@
     "ts": "2026-11-20T13:17"
    },
    "last": {
-    "dec": 1.4384,
-    "edge": -4.9,
+    "dec": 1.4464,
+    "edge": -4.4,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 68.0
+     "book": "Polymarket",
+     "cents": 68.1
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -9381,14 +9418,14 @@
     "ts": "2026-11-20T13:17"
    },
    "last": {
-    "dec": 1.9512,
-    "edge": -4.0,
+    "dec": 1.9146,
+    "edge": -5.8,
     "point": -4.5,
     "price": {
      "book": "Polymarket",
-     "cents": 50.0
+     "cents": 51.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -9422,14 +9459,14 @@
     "ts": "2026-11-17T14:07"
    },
    "last": {
-    "dec": 1.6604,
-    "edge": -4.3,
+    "dec": 1.634,
+    "edge": -6.3,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 59.0
+     "cents": 60.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -9460,13 +9497,13 @@
     "ts": "2026-11-17T14:07"
    },
    "last": {
-    "dec": 1.9901,
-    "edge": -5.2,
+    "dec": 1.9804,
+    "edge": -5.7,
     "point": -3.0,
     "price": {
-     "odds": -101
+     "odds": -102
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -9501,13 +9538,13 @@
    },
    "last": {
     "dec": 5.5594,
-    "edge": 2.1,
+    "edge": 2.6,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 17.0
     },
-    "ts": "2026-11-27T14:22"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -9526,6 +9563,43 @@
     "why": [
      "2.1% cheaper than the sportsbooks\u2019 fair price",
      "our model gives them 21% to win, the market 18%"
+    ]
+   }
+  },
+  "total|under|48.5": {
+   "first": {
+    "dec": 1.8965,
+    "edge": 5.1,
+    "point": 48.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.0
+    },
+    "ts": "2026-11-28T13:11"
+   },
+   "last": {
+    "dec": 1.8965,
+    "edge": 5.1,
+    "point": 48.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.0
+    },
+    "ts": "2026-11-28T13:11"
+   },
+   "pick": {
+    "edgeFrom": "wind",
+    "mk": "total",
+    "point": 48.5,
+    "side": "under",
+    "src": [
+     "wind"
+    ],
+    "suggested": false,
+    "text": "Under 48.5",
+    "units": 1.0,
+    "why": [
+     "13 mph wind forecast"
     ]
    }
   }
@@ -9550,7 +9624,7 @@
      "book": "Polymarket",
      "cents": 30.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -9891,13 +9965,13 @@
    },
    "last": {
     "dec": 1.9146,
-    "edge": -4.6,
+    "edge": -6.1,
     "point": 1.5,
     "price": {
      "book": "Polymarket",
      "cents": 51.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -9981,7 +10055,7 @@
      "book": "Polymarket",
      "cents": 26.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10013,13 +10087,13 @@
    },
    "last": {
     "dec": 1.9893,
-    "edge": -5.6,
+    "edge": -4.1,
     "point": 6.5,
     "price": {
      "book": "Polymarket",
      "cents": 49.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10060,7 +10134,7 @@
      "book": "Kalshi",
      "cents": 14.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10097,7 +10171,7 @@
     "price": {
      "odds": -110
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10313,6 +10387,47 @@
    }
   }
  },
+ "2026_13_GB_NO": {
+  "ml|home|": {
+   "first": {
+    "dec": 2.983,
+    "edge": -4.4,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 32.0
+    },
+    "ts": "2026-11-28T13:11"
+   },
+   "last": {
+    "dec": 2.983,
+    "edge": -4.4,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 32.0
+    },
+    "ts": "2026-11-28T13:11"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 7.1,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Saints to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 40% to win, the market 33%"
+    ]
+   }
+  }
+ },
  "2026_13_HOU_PIT": {
   "ml|home|": {
    "first": {
@@ -10404,14 +10519,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 1.9512,
-    "edge": -4.8,
+    "dec": 1.9705,
+    "edge": -4.5,
     "point": null,
     "price": {
-     "book": "Polymarket",
-     "cents": 50.0
+     "book": "Kalshi",
+     "cents": 49.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10448,7 +10563,7 @@
     "price": {
      "odds": 101
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-28T13:11"
    },
    "pick": {
     "edgeFrom": "spread",
