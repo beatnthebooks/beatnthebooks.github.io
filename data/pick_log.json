@@ -10242,7 +10242,7 @@
      "book": "Kalshi",
      "cents": 17.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10280,7 +10280,7 @@
      "book": "Polymarket",
      "cents": 51.9
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10399,7 +10399,7 @@
      "book": "Kalshi",
      "cents": 27.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10509,14 +10509,14 @@
     "ts": "2026-11-28T13:11"
    },
    "last": {
-    "dec": 3.3317,
-    "edge": -8.6,
+    "dec": 3.4001,
+    "edge": -6.8,
     "point": null,
     "price": {
-     "book": "Polymarket",
-     "cents": 29.0
+     "book": "Kalshi",
+     "cents": 28.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10555,7 +10555,7 @@
      "book": "Kalshi",
      "cents": 49.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10596,7 +10596,7 @@
      "book": "Polymarket",
      "cents": 41.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10633,7 +10633,7 @@
     "price": {
      "odds": -110
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10667,14 +10667,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 2.075,
-    "edge": -2.8,
+    "dec": 2.0947,
+    "edge": -1.9,
     "point": null,
     "price": {
-     "book": "Polymarket",
-     "cents": 46.9
+     "book": "Kalshi",
+     "cents": 46.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10712,7 +10712,7 @@
      "book": "Kalshi",
      "cents": 50.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10872,7 +10872,7 @@
      "book": "Kalshi",
      "cents": 28.0
     },
-    "ts": "2026-11-29T20:16"
+    "ts": "2026-11-29T22:11"
    },
    "pick": {
     "edgeFrom": "lean",
