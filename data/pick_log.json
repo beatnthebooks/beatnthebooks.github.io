@@ -10235,14 +10235,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 7.2507,
-    "edge": 6.5,
+    "dec": 5.5594,
+    "edge": -6.5,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 13.0
+     "cents": 17.0
     },
-    "ts": "2026-11-29T05:06"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10273,13 +10273,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 1.9091,
-    "edge": -7.0,
-    "point": 12.5,
+    "dec": 1.8807,
+    "edge": -8.4,
+    "point": 10.5,
     "price": {
-     "odds": -110
+     "book": "Polymarket",
+     "cents": 51.9
     },
-    "ts": "2026-11-29T05:06"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10391,14 +10392,14 @@
     "ts": "2026-11-27T20:58"
    },
    "last": {
-    "dec": 3.4001,
-    "edge": -6.2,
+    "dec": 3.5236,
+    "edge": -6.3,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 28.0
+     "cents": 27.0
     },
-    "ts": "2026-11-28T05:19"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10508,14 +10509,14 @@
     "ts": "2026-11-28T13:11"
    },
    "last": {
-    "dec": 3.1776,
-    "edge": -5.5,
+    "dec": 3.3317,
+    "edge": -8.6,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 30.0
+     "book": "Polymarket",
+     "cents": 29.0
     },
-    "ts": "2026-11-29T16:39"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10534,6 +10535,45 @@
      "our model gives them 40% to win, the market 33%"
     ]
    }
+  },
+  "spread|home|6.5": {
+   "first": {
+    "dec": 1.9697,
+    "edge": -4.0,
+    "point": 6.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 49.0
+    },
+    "ts": "2026-11-29T20:16"
+   },
+   "last": {
+    "dec": 1.9697,
+    "edge": -4.0,
+    "point": 6.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 49.0
+    },
+    "ts": "2026-11-29T20:16"
+   },
+   "pick": {
+    "edgeFrom": "spread",
+    "mk": "spread",
+    "model": 7.4,
+    "point": 6.5,
+    "rec": "spread",
+    "side": "home",
+    "src": [
+     "spread"
+    ],
+    "suggested": true,
+    "text": "Saints +6.5",
+    "units": 0.25,
+    "why": [
+     "our model has them losing by 3.3; the line says losing by 6.5"
+    ]
+   }
   }
  },
  "2026_13_HOU_PIT": {
@@ -10549,14 +10589,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 2.5885,
-    "edge": -8.7,
+    "dec": 2.3701,
+    "edge": -7.0,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 37.0
+     "book": "Polymarket",
+     "cents": 41.0
     },
-    "ts": "2026-11-29T05:06"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10587,13 +10627,13 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 1.9524,
+    "dec": 1.9091,
     "edge": -7.0,
-    "point": 3.5,
+    "point": 3.0,
     "price": {
-     "odds": -105
+     "odds": -110
     },
-    "ts": "2026-11-29T05:06"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10627,14 +10667,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 2.0947,
-    "edge": -1.9,
+    "dec": 2.075,
+    "edge": -2.8,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 46.0
+     "book": "Polymarket",
+     "cents": 46.9
     },
-    "ts": "2026-11-29T16:39"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10666,13 +10706,13 @@
    },
    "last": {
     "dec": 1.9324,
-    "edge": -5.4,
+    "edge": -5.8,
     "point": 1.5,
     "price": {
      "book": "Kalshi",
      "cents": 50.0
     },
-    "ts": "2026-11-29T16:39"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10825,14 +10865,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 3.5236,
-    "edge": -3.9,
+    "dec": 3.4001,
+    "edge": -1.6,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 27.0
+     "cents": 28.0
     },
-    "ts": "2026-11-24T23:46"
+    "ts": "2026-11-29T20:16"
    },
    "pick": {
     "edgeFrom": "lean",
