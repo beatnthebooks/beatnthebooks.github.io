@@ -10399,7 +10399,7 @@
      "book": "Polymarket",
      "cents": 28.0
     },
-    "ts": "2026-12-04T02:41"
+    "ts": "2026-12-04T05:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10516,7 +10516,7 @@
      "book": "Polymarket",
      "cents": 28.0
     },
-    "ts": "2026-12-04T02:41"
+    "ts": "2026-12-04T05:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10752,7 +10752,7 @@
     "price": {
      "odds": -110
     },
-    "ts": "2026-12-04T02:41"
+    "ts": "2026-12-04T05:32"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10976,6 +10976,49 @@
    }
   }
  },
+ "2026_14_IND_PHI": {
+  "ml|away|": {
+   "first": {
+    "dec": 2.7328,
+    "edge": 2.3,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 35.0
+    },
+    "ts": "2026-12-04T05:32"
+   },
+   "last": {
+    "dec": 2.7328,
+    "edge": 2.3,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 35.0
+    },
+    "ts": "2026-12-04T05:32"
+   },
+   "pick": {
+    "edgeFrom": "gap",
+    "mk": "ml",
+    "model": 7.5,
+    "point": null,
+    "rec": "ml",
+    "side": "away",
+    "src": [
+     "gap",
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Colts to win",
+    "units": 0.75,
+    "why": [
+     "2.3% cheaper than the sportsbooks\u2019 fair price",
+     "our model gives them 42% to win, the market 37%"
+    ]
+   }
+  }
+ },
  "2026_14_MIN_NE": {
   "ml|home|": {
    "first": {
@@ -10996,7 +11039,7 @@
      "book": "Kalshi",
      "cents": 29.0
     },
-    "ts": "2026-12-04T02:41"
+    "ts": "2026-12-04T05:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11037,7 +11080,7 @@
      "book": "Kalshi",
      "cents": 27.0
     },
-    "ts": "2026-12-04T02:41"
+    "ts": "2026-12-04T05:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11074,7 +11117,7 @@
     "price": {
      "odds": -108
     },
-    "ts": "2026-12-04T02:41"
+    "ts": "2026-12-04T05:32"
    },
    "pick": {
     "edgeFrom": "spread",
