@@ -10321,7 +10321,7 @@
      "book": "Polymarket",
      "cents": 27.0
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10418,6 +10418,43 @@
      "our model has them losing by 2.2; the line says losing by 6"
     ]
    }
+  },
+  "total|under|40.5": {
+   "first": {
+    "dec": 1.8807,
+    "edge": 3.6,
+    "point": 40.5,
+    "price": {
+     "book": "Polymarket",
+     "cents": 51.9
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "last": {
+    "dec": 1.8807,
+    "edge": 3.6,
+    "point": 40.5,
+    "price": {
+     "book": "Polymarket",
+     "cents": 51.9
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "pick": {
+    "edgeFrom": "wind",
+    "mk": "total",
+    "point": 40.5,
+    "side": "under",
+    "src": [
+     "wind"
+    ],
+    "suggested": false,
+    "text": "Under 40.5",
+    "units": 1.0,
+    "why": [
+     "13 mph wind forecast"
+    ]
+   }
   }
  },
  "2026_13_DAL_SEA": {
@@ -10434,13 +10471,13 @@
    },
    "last": {
     "dec": 3.446,
-    "edge": -6.1,
+    "edge": -12.9,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 28.0
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10535,6 +10572,43 @@
      "our model has them winning by 6.4; the line says winning by 3.5"
     ]
    }
+  },
+  "total|under|53.5": {
+   "first": {
+    "dec": 1.8965,
+    "edge": 4.8,
+    "point": 53.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "last": {
+    "dec": 1.8965,
+    "edge": 4.8,
+    "point": 53.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "pick": {
+    "edgeFrom": "roof",
+    "mk": "total",
+    "point": 53.5,
+    "side": "under",
+    "src": [
+     "roof"
+    ],
+    "suggested": false,
+    "text": "Under 53.5",
+    "units": 0.5,
+    "why": [
+     "12 mph wind forecast, only if the roof is open"
+    ]
+   }
   }
  },
  "2026_13_GB_NO": {
@@ -10551,13 +10625,13 @@
    },
    "last": {
     "dec": 3.446,
-    "edge": -1.6,
+    "edge": -3.0,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 28.0
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10630,13 +10704,13 @@
    },
    "last": {
     "dec": 2.113,
-    "edge": -6.7,
+    "edge": -6.3,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 46.1
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10674,7 +10748,7 @@
      "book": "Polymarket",
      "cents": 49.0
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10691,6 +10765,45 @@
     "units": 0.25,
     "why": [
      "our model has them winning by 2.8; the line says losing by 3"
+    ]
+   }
+  }
+ },
+ "2026_13_JAX_CHI": {
+  "total|under|43.5": {
+   "first": {
+    "dec": 1.8965,
+    "edge": 5.0,
+    "point": 43.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "last": {
+    "dec": 1.8965,
+    "edge": 5.0,
+    "point": 43.5,
+    "price": {
+     "book": "Kalshi",
+     "cents": 51.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "pick": {
+    "edgeFrom": "wind",
+    "mk": "total",
+    "point": 43.5,
+    "side": "under",
+    "src": [
+     "wind"
+    ],
+    "suggested": false,
+    "text": "Under 43.5",
+    "units": 1.0,
+    "why": [
+     "12 mph wind forecast"
     ]
    }
   }
@@ -11013,6 +11126,45 @@
    }
   }
  },
+ "2026_13_WAS_TEN": {
+  "total|under|42.5": {
+   "first": {
+    "dec": 1.9893,
+    "edge": 8.8,
+    "point": 42.5,
+    "price": {
+     "book": "Polymarket",
+     "cents": 49.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "last": {
+    "dec": 1.9893,
+    "edge": 8.8,
+    "point": 42.5,
+    "price": {
+     "book": "Polymarket",
+     "cents": 49.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "pick": {
+    "edgeFrom": "wind",
+    "mk": "total",
+    "point": 42.5,
+    "side": "under",
+    "src": [
+     "wind"
+    ],
+    "suggested": false,
+    "text": "Under 42.5",
+    "units": 1.5,
+    "why": [
+     "12 mph wind forecast"
+    ]
+   }
+  }
+ },
  "2026_14_CHI_MIA": {
   "ml|home|": {
    "first": {
@@ -11099,6 +11251,47 @@
    }
   }
  },
+ "2026_14_LAC_LV": {
+  "ml|away|": {
+   "first": {
+    "dec": 2.5885,
+    "edge": -2.7,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 37.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "last": {
+    "dec": 2.5885,
+    "edge": -2.7,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 37.0
+    },
+    "ts": "2026-12-05T13:36"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 10.4,
+    "point": null,
+    "rec": "ml",
+    "side": "away",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Chargers to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 48% to win, the market 39%"
+    ]
+   }
+  }
+ },
  "2026_14_MIN_NE": {
   "ml|home|": {
    "first": {
@@ -11112,14 +11305,14 @@
     "ts": "2026-12-03T07:56"
    },
    "last": {
-    "dec": 3.4001,
-    "edge": -2.9,
+    "dec": 3.285,
+    "edge": -6.2,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 28.0
+     "cents": 29.0
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11160,7 +11353,7 @@
      "book": "Kalshi",
      "cents": 27.0
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11192,12 +11385,12 @@
    },
    "last": {
     "dec": 1.9259,
-    "edge": -3.6,
+    "edge": -6.8,
     "point": 7.0,
     "price": {
      "odds": -108
     },
-    "ts": "2026-12-05T05:15"
+    "ts": "2026-12-05T13:36"
    },
    "pick": {
     "edgeFrom": "spread",
