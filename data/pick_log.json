@@ -10476,7 +10476,7 @@
      "book": "Polymarket",
      "cents": 27.0
     },
-    "ts": "2026-12-06T13:33"
+    "ts": "2026-12-06T16:45"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10703,13 +10703,13 @@
    },
    "last": {
     "dec": 2.113,
-    "edge": -6.3,
+    "edge": -6.2,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 46.1
     },
-    "ts": "2026-12-06T13:33"
+    "ts": "2026-12-06T16:45"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10740,13 +10740,14 @@
     "ts": "2026-11-24T15:36"
    },
    "last": {
-    "dec": 1.8696,
+    "dec": 1.8632,
     "edge": -6.7,
     "point": 2.5,
     "price": {
-     "odds": -115
+     "book": "Kalshi",
+     "cents": 51.9
     },
-    "ts": "2026-12-06T13:33"
+    "ts": "2026-12-06T16:45"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -10785,7 +10786,7 @@
      "book": "Polymarket",
      "cents": 51.9
     },
-    "ts": "2026-12-06T13:33"
+    "ts": "2026-12-06T16:45"
    },
    "pick": {
     "edgeFrom": "wind",
@@ -11299,14 +11300,14 @@
     "ts": "2026-12-05T13:36"
    },
    "last": {
-    "dec": 2.5885,
-    "edge": -3.4,
+    "dec": 2.7328,
+    "edge": -1.6,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 37.0
+     "cents": 35.0
     },
-    "ts": "2026-12-06T05:00"
+    "ts": "2026-12-06T16:45"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11378,13 +11379,13 @@
    },
    "last": {
     "dec": 3.285,
-    "edge": -5.3,
+    "edge": -0.0,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 29.0
     },
-    "ts": "2026-12-06T05:00"
+    "ts": "2026-12-06T16:45"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11418,14 +11419,14 @@
     "ts": "2026-12-02T03:33"
    },
    "last": {
-    "dec": 3.6567,
-    "edge": -7.4,
+    "dec": 3.285,
+    "edge": -17.2,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 26.0
+     "cents": 29.0
     },
-    "ts": "2026-12-06T05:00"
+    "ts": "2026-12-06T16:45"
    },
    "pick": {
     "edgeFrom": "lean",
