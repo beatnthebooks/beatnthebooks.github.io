@@ -10469,14 +10469,14 @@
     "ts": "2026-11-27T20:58"
    },
    "last": {
-    "dec": 3.5698,
-    "edge": -8.8,
+    "dec": 3.3317,
+    "edge": -9.1,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 27.0
+     "cents": 29.0
     },
-    "ts": "2026-12-06T22:13"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -10547,14 +10547,14 @@
     "ts": "2026-12-06T20:08"
    },
    "last": {
-    "dec": 1.8965,
-    "edge": 4.3,
+    "dec": 1.8632,
+    "edge": 3.3,
     "point": 51.5,
     "price": {
      "book": "Kalshi",
-     "cents": 51.0
+     "cents": 51.9
     },
-    "ts": "2026-12-06T22:13"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "wind",
@@ -11376,14 +11376,14 @@
     "ts": "2026-12-05T13:36"
    },
    "last": {
-    "dec": 2.6938,
-    "edge": -3.4,
+    "dec": 2.7328,
+    "edge": -4.9,
     "point": null,
     "price": {
-     "book": "Polymarket",
-     "cents": 36.0
+     "book": "Kalshi",
+     "cents": 35.0
     },
-    "ts": "2026-12-06T22:13"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11414,13 +11414,14 @@
     "ts": "2026-12-05T19:56"
    },
    "last": {
-    "dec": 2.0,
-    "edge": -6.9,
-    "point": 3.0,
+    "dec": 1.9893,
+    "edge": -5.1,
+    "point": 3.5,
     "price": {
-     "odds": 100
+     "book": "Polymarket",
+     "cents": 49.0
     },
-    "ts": "2026-12-06T05:00"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11454,14 +11455,14 @@
     "ts": "2026-12-03T07:56"
    },
    "last": {
-    "dec": 3.0175,
-    "edge": -4.8,
+    "dec": 3.1222,
+    "edge": -2.2,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 32.1
+     "cents": 31.0
     },
-    "ts": "2026-12-06T22:13"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11496,13 +11497,13 @@
    },
    "last": {
     "dec": 3.4001,
-    "edge": -10.6,
+    "edge": -12.5,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 28.0
     },
-    "ts": "2026-12-06T22:13"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11534,12 +11535,12 @@
    },
    "last": {
     "dec": 1.8929,
-    "edge": -6.7,
+    "edge": -6.5,
     "point": 7.0,
     "price": {
      "odds": -112
     },
-    "ts": "2026-12-06T22:13"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11572,13 +11573,13 @@
     "ts": "2026-12-06T22:13"
    },
    "last": {
-    "dec": 1.9259,
-    "edge": -6.6,
+    "dec": 1.9009,
+    "edge": -7.4,
     "point": -10.0,
     "price": {
-     "odds": -108
+     "odds": -111
     },
-    "ts": "2026-12-06T22:13"
+    "ts": "2026-12-07T06:15"
    },
    "pick": {
     "edgeFrom": "spread",
