@@ -11291,13 +11291,13 @@
    },
    "last": {
     "dec": 2.8945,
-    "edge": -6.1,
+    "edge": -3.2,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 33.0
     },
-    "ts": "2026-12-08T02:13"
+    "ts": "2026-12-08T16:40"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11418,13 +11418,13 @@
    },
    "last": {
     "dec": 2.0274,
-    "edge": -4.9,
+    "edge": -4.7,
     "point": 2.5,
     "price": {
      "book": "Polymarket",
      "cents": 48.1
     },
-    "ts": "2026-12-07T21:51"
+    "ts": "2026-12-08T16:40"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11538,13 +11538,13 @@
    },
    "last": {
     "dec": 3.1222,
-    "edge": -1.5,
+    "edge": 2.9,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 31.0
     },
-    "ts": "2026-12-08T02:13"
+    "ts": "2026-12-08T16:40"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11578,14 +11578,14 @@
     "ts": "2026-12-07T21:51"
    },
    "last": {
-    "dec": 1.9146,
-    "edge": -6.1,
+    "dec": 1.9512,
+    "edge": -4.9,
     "point": -5.5,
     "price": {
      "book": "Polymarket",
-     "cents": 51.0
+     "cents": 50.0
     },
-    "ts": "2026-12-08T02:13"
+    "ts": "2026-12-08T16:40"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11697,14 +11697,14 @@
     "ts": "2026-12-07T21:51"
    },
    "last": {
-    "dec": 5.0553,
-    "edge": 6.4,
+    "dec": 4.7348,
+    "edge": 5.1,
     "point": null,
     "price": {
-     "book": "Polymarket",
-     "cents": 19.0
+     "book": "Kalshi",
+     "cents": 20.0
     },
-    "ts": "2026-12-08T02:13"
+    "ts": "2026-12-08T16:40"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -11733,14 +11733,13 @@
     "ts": "2026-12-06T22:13"
    },
    "last": {
-    "dec": 1.9146,
+    "dec": 1.8696,
     "edge": -6.7,
-    "point": -8.5,
+    "point": -7.5,
     "price": {
-     "book": "Polymarket",
-     "cents": 51.0
+     "odds": -115
     },
-    "ts": "2026-12-08T02:13"
+    "ts": "2026-12-08T16:40"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11757,6 +11756,283 @@
     "units": 0.25,
     "why": [
      "our model has them winning by 14.0; the line says winning by 10"
+    ]
+   }
+  }
+ },
+ "2026_15_BAL_PIT": {
+  "ml|home|": {
+   "first": {
+    "dec": 1.6749,
+    "edge": -5.0,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 58.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "last": {
+    "dec": 1.6749,
+    "edge": -5.0,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 58.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 6.4,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Steelers to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 71% to win, the market 58%"
+    ]
+   }
+  }
+ },
+ "2026_15_MIA_GB": {
+  "ml|away|": {
+   "first": {
+    "dec": 9.4073,
+    "edge": 8.9,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 10.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "last": {
+    "dec": 9.4073,
+    "edge": 8.9,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 10.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "pick": {
+    "edgeFrom": "gap",
+    "mk": "ml",
+    "model": 34.9,
+    "point": null,
+    "rec": "ml",
+    "side": "away",
+    "src": [
+     "gap",
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Dolphins to win",
+    "units": 0.75,
+    "why": [
+     "8.9% cheaper than the sportsbooks\u2019 fair price",
+     "our model gives them 18% to win, the market 12%"
+    ]
+   }
+  },
+  "spread|away|14.5": {
+   "first": {
+    "dec": 1.9091,
+    "edge": -6.8,
+    "point": 14.5,
+    "price": {
+     "odds": -110
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "last": {
+    "dec": 1.9091,
+    "edge": -6.8,
+    "point": 14.5,
+    "price": {
+     "odds": -110
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "pick": {
+    "edgeFrom": "spread",
+    "mk": "spread",
+    "model": 6.4,
+    "point": 14.5,
+    "rec": "spread",
+    "side": "away",
+    "src": [
+     "spread"
+    ],
+    "suggested": true,
+    "text": "Dolphins +14.5",
+    "units": 0.25,
+    "why": [
+     "our model has them losing by 10.5; the line says losing by 14.5"
+    ]
+   }
+  }
+ },
+ "2026_15_NE_KC": {
+  "ml|away|": {
+   "first": {
+    "dec": 4.9807,
+    "edge": -10.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 19.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "last": {
+    "dec": 4.9807,
+    "edge": -10.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 19.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 32.2,
+    "point": null,
+    "rec": "ml",
+    "side": "away",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Patriots to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 37% to win, the market 19%"
+    ]
+   }
+  },
+  "spread|away|9.5": {
+   "first": {
+    "dec": 1.9091,
+    "edge": -7.0,
+    "point": 9.5,
+    "price": {
+     "odds": -110
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "last": {
+    "dec": 1.9091,
+    "edge": -7.0,
+    "point": 9.5,
+    "price": {
+     "odds": -110
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "pick": {
+    "edgeFrom": "spread",
+    "mk": "spread",
+    "model": 11.5,
+    "point": 9.5,
+    "rec": "spread",
+    "side": "away",
+    "src": [
+     "spread"
+    ],
+    "suggested": true,
+    "text": "Patriots +9.5",
+    "units": 0.25,
+    "why": [
+     "our model has them losing by 3.6; the line says losing by 9.5"
+    ]
+   }
+  }
+ },
+ "2026_15_NYJ_ARI": {
+  "ml|home|": {
+   "first": {
+    "dec": 2.2881,
+    "edge": -9.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 42.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "last": {
+    "dec": 2.2881,
+    "edge": -9.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 42.0
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 10.1,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Cardinals to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 58% to win, the market 41%"
+    ]
+   }
+  },
+  "spread|home|3": {
+   "first": {
+    "dec": 1.9615,
+    "edge": -4.4,
+    "point": 3.0,
+    "price": {
+     "odds": -104
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "last": {
+    "dec": 1.9615,
+    "edge": -4.4,
+    "point": 3.0,
+    "price": {
+     "odds": -104
+    },
+    "ts": "2026-12-08T16:40"
+   },
+   "pick": {
+    "edgeFrom": "spread",
+    "mk": "spread",
+    "model": 13.0,
+    "point": 3.0,
+    "rec": "spread",
+    "side": "home",
+    "src": [
+     "spread"
+    ],
+    "suggested": true,
+    "text": "Cardinals +3",
+    "units": 0.25,
+    "why": [
+     "our model has them winning by 2.4; the line says losing by 3"
     ]
    }
   }
