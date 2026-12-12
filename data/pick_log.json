@@ -11332,13 +11332,13 @@
    },
    "last": {
     "dec": 11.9503,
-    "edge": 9.9,
+    "edge": 11.7,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 8.0
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -11418,13 +11418,13 @@
    },
    "last": {
     "dec": 2.0274,
-    "edge": -5.4,
+    "edge": -4.1,
     "point": 2.5,
     "price": {
      "book": "Polymarket",
      "cents": 48.1
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11624,7 +11624,7 @@
      "book": "Polymarket",
      "cents": 51.0
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11658,14 +11658,14 @@
     "ts": "2026-12-02T03:33"
    },
    "last": {
-    "dec": 4.3792,
-    "edge": -5.5,
+    "dec": 4.5791,
+    "edge": -6.7,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 22.0
+     "cents": 21.0
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11696,13 +11696,14 @@
     "ts": "2026-12-02T03:33"
    },
    "last": {
-    "dec": 1.8929,
-    "edge": -6.5,
-    "point": 7.0,
+    "dec": 1.9512,
+    "edge": -5.1,
+    "point": 9.5,
     "price": {
-     "odds": -112
+     "book": "Polymarket",
+     "cents": 50.0
     },
-    "ts": "2026-12-07T06:15"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11813,14 +11814,13 @@
     "ts": "2026-12-06T22:13"
    },
    "last": {
-    "dec": 1.8807,
-    "edge": -7.8,
-    "point": -9.5,
+    "dec": 1.9524,
+    "edge": -6.5,
+    "point": -10.0,
     "price": {
-     "book": "Polymarket",
-     "cents": 51.9
+     "odds": -105
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11898,7 +11898,7 @@
     "price": {
      "odds": -115
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -11933,13 +11933,13 @@
    },
    "last": {
     "dec": 1.6749,
-    "edge": -6.9,
+    "edge": -6.0,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 58.0
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -11971,12 +11971,12 @@
    },
    "last": {
     "dec": 1.9804,
-    "edge": -6.0,
+    "edge": -5.6,
     "point": -3.0,
     "price": {
      "odds": -102
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12011,13 +12011,13 @@
    },
    "last": {
     "dec": 1.4799,
-    "edge": -4.6,
+    "edge": -4.8,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 66.0
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12049,12 +12049,12 @@
    },
    "last": {
     "dec": 1.9615,
-    "edge": -6.5,
+    "edge": -3.8,
     "point": -4.5,
     "price": {
      "odds": -104
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12251,7 +12251,7 @@
     "price": {
      "odds": -106
     },
-    "ts": "2026-12-11T06:02"
+    "ts": "2026-12-11T22:37"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12346,6 +12346,49 @@
     "units": 0.25,
     "why": [
      "our model has them winning by 2.4; the line says losing by 3"
+    ]
+   }
+  }
+ },
+ "2026_15_SEA_PHI": {
+  "ml|away|": {
+   "first": {
+    "dec": 1.3104,
+    "edge": 2.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 75.0
+    },
+    "ts": "2026-12-11T22:37"
+   },
+   "last": {
+    "dec": 1.3104,
+    "edge": 2.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 75.0
+    },
+    "ts": "2026-12-11T22:37"
+   },
+   "pick": {
+    "edgeFrom": "gap",
+    "mk": "ml",
+    "model": 3.2,
+    "point": null,
+    "rec": "ml",
+    "side": "away",
+    "src": [
+     "gap",
+     "lean"
+    ],
+    "suggested": false,
+    "text": "Seahawks to win",
+    "units": 0.75,
+    "why": [
+     "2.6% cheaper than the sportsbooks\u2019 fair price",
+     "our model gives them 79% to win, the market 78%"
     ]
    }
   }
