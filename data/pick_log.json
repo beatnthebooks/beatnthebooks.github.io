@@ -12006,13 +12006,13 @@
     "ts": "2026-12-09T19:49"
    },
    "last": {
-    "dec": 1.9804,
-    "edge": -4.3,
+    "dec": 1.9346,
+    "edge": -7.0,
     "point": -3.0,
     "price": {
-     "odds": -102
+     "odds": -107
     },
-    "ts": "2026-12-14T00:23"
+    "ts": "2026-12-14T12:03"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12046,14 +12046,14 @@
     "ts": "2026-12-14T00:23"
    },
    "last": {
-    "dec": 2.5885,
-    "edge": -4.2,
+    "dec": 2.6938,
+    "edge": -4.5,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 37.0
+     "book": "Polymarket",
+     "cents": 36.0
     },
-    "ts": "2026-12-14T00:23"
+    "ts": "2026-12-14T12:03"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12203,14 +12203,13 @@
     "ts": "2026-12-09T19:49"
    },
    "last": {
-    "dec": 1.8965,
-    "edge": -7.6,
-    "point": -5.5,
+    "dec": 1.9174,
+    "edge": -6.8,
+    "point": -6.0,
     "price": {
-     "book": "Kalshi",
-     "cents": 51.0
+     "odds": -109
     },
-    "ts": "2026-12-14T00:23"
+    "ts": "2026-12-14T12:03"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12244,14 +12243,14 @@
     "ts": "2026-12-12T21:23"
    },
    "last": {
-    "dec": 2.5885,
-    "edge": 4.4,
+    "dec": 2.6938,
+    "edge": -3.4,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 37.0
+     "book": "Polymarket",
+     "cents": 36.0
     },
-    "ts": "2026-12-14T00:23"
+    "ts": "2026-12-14T12:03"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12685,14 +12684,14 @@
     "ts": "2026-12-13T20:43"
    },
    "last": {
-    "dec": 5.0553,
-    "edge": 5.3,
+    "dec": 5.341,
+    "edge": 5.7,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 19.0
+     "cents": 18.0
     },
-    "ts": "2026-12-14T00:23"
+    "ts": "2026-12-14T12:03"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12707,6 +12706,49 @@
     "units": 0.5,
     "why": [
      "5.3% cheaper than the sportsbooks\u2019 fair price"
+    ]
+   }
+  }
+ },
+ "2026_15_SF_LAC": {
+  "ml|home|": {
+   "first": {
+    "dec": 7.3694,
+    "edge": 10.2,
+    "point": null,
+    "price": {
+     "book": "Polymarket",
+     "cents": 13.0
+    },
+    "ts": "2026-12-14T12:03"
+   },
+   "last": {
+    "dec": 7.3694,
+    "edge": 10.2,
+    "point": null,
+    "price": {
+     "book": "Polymarket",
+     "cents": 13.0
+    },
+    "ts": "2026-12-14T12:03"
+   },
+   "pick": {
+    "edgeFrom": "gap",
+    "mk": "ml",
+    "model": 11.8,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "gap",
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Chargers to win",
+    "units": 0.75,
+    "why": [
+     "10.2% cheaper than the sportsbooks\u2019 fair price",
+     "our model gives them 15% to win, the market 15%"
     ]
    }
   }
