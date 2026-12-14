@@ -11975,7 +11975,7 @@
      "book": "Kalshi",
      "cents": 60.0
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12012,7 +12012,7 @@
     "price": {
      "odds": -102
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12029,6 +12029,47 @@
     "units": 0.25,
     "why": [
      "our model has them winning by 6.8; the line says winning by 2.5"
+    ]
+   }
+  }
+ },
+ "2026_15_CIN_CAR": {
+  "ml|home|": {
+   "first": {
+    "dec": 2.5885,
+    "edge": -4.2,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 37.0
+    },
+    "ts": "2026-12-14T00:23"
+   },
+   "last": {
+    "dec": 2.5885,
+    "edge": -4.2,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 37.0
+    },
+    "ts": "2026-12-14T00:23"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 5.0,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Panthers to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 44% to win, the market 38%"
     ]
    }
   }
@@ -12053,7 +12094,7 @@
      "book": "Polymarket",
      "cents": 55.9
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12169,7 +12210,7 @@
      "book": "Kalshi",
      "cents": 51.0
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12203,14 +12244,14 @@
     "ts": "2026-12-12T21:23"
    },
    "last": {
-    "dec": 2.4591,
-    "edge": -3.6,
+    "dec": 2.5885,
+    "edge": 4.4,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 39.0
+     "cents": 37.0
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12253,7 +12294,7 @@
      "book": "Polymarket",
      "cents": 46.9
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12268,6 +12309,49 @@
     "units": 0.5,
     "why": [
      "3.8% cheaper than the sportsbooks\u2019 fair price"
+    ]
+   }
+  }
+ },
+ "2026_15_JAX_HOU": {
+  "ml|home|": {
+   "first": {
+    "dec": 2.2881,
+    "edge": 4.4,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 42.0
+    },
+    "ts": "2026-12-14T00:23"
+   },
+   "last": {
+    "dec": 2.2881,
+    "edge": 4.4,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 42.0
+    },
+    "ts": "2026-12-14T00:23"
+   },
+   "pick": {
+    "edgeFrom": "gap",
+    "mk": "ml",
+    "model": 4.8,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "gap",
+     "lean"
+    ],
+    "suggested": false,
+    "text": "Texans to win",
+    "units": 0.75,
+    "why": [
+     "4.4% cheaper than the sportsbooks\u2019 fair price",
+     "our model gives them 46% to win, the market 46%"
     ]
    }
   }
@@ -12372,7 +12456,7 @@
      "book": "Kalshi",
      "cents": 18.0
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12608,7 +12692,7 @@
      "book": "Polymarket",
      "cents": 19.0
     },
-    "ts": "2026-12-13T20:43"
+    "ts": "2026-12-14T00:23"
    },
    "pick": {
     "edgeFrom": "gap",
