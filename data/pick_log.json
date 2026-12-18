@@ -11975,7 +11975,7 @@
      "book": "Polymarket",
      "cents": 57.1
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12046,14 +12046,14 @@
     "ts": "2026-12-14T00:23"
    },
    "last": {
-    "dec": 2.6938,
-    "edge": -3.7,
+    "dec": 2.6176,
+    "edge": -5.3,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 36.0
+     "cents": 37.0
     },
-    "ts": "2026-12-17T20:52"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12245,12 +12245,12 @@
    },
    "last": {
     "dec": 2.0,
-    "edge": -4.4,
+    "edge": -4.3,
     "point": -7.0,
     "price": {
      "odds": 100
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12291,7 +12291,7 @@
      "book": "Kalshi",
      "cents": 34.0
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12406,13 +12406,13 @@
    },
    "last": {
     "dec": 2.7699,
-    "edge": -3.6,
+    "edge": -5.0,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 35.0
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12485,12 +12485,12 @@
    },
    "last": {
     "dec": 2.01,
-    "edge": -4.2,
+    "edge": -7.0,
     "point": 3.5,
     "price": {
      "odds": 101
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12531,7 +12531,7 @@
      "book": "Polymarket",
      "cents": 12.0
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12611,7 +12611,7 @@
      "book": "Polymarket",
      "cents": 16.0
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12729,7 +12729,7 @@
      "book": "Polymarket",
      "cents": 32.1
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13052,7 +13052,7 @@
      "book": "Kalshi",
      "cents": 19.0
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13327,7 +13327,7 @@
      "book": "Kalshi",
      "cents": 30.0
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -13522,7 +13522,7 @@
     "price": {
      "odds": -104
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-18T15:20"
    },
    "pick": {
     "edgeFrom": "spread",
