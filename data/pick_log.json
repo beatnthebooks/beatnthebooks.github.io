@@ -12289,7 +12289,7 @@
      "book": "Polymarket",
      "cents": 51.9
     },
-    "ts": "2026-12-20T10:23"
+    "ts": "2026-12-20T13:59"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12682,13 +12682,13 @@
    },
    "last": {
     "dec": 5.9981,
-    "edge": -3.3,
+    "edge": 2.2,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 16.0
     },
-    "ts": "2026-12-20T10:23"
+    "ts": "2026-12-20T13:59"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12726,7 +12726,7 @@
      "book": "Polymarket",
      "cents": 50.0
     },
-    "ts": "2026-12-20T10:23"
+    "ts": "2026-12-20T13:59"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12800,13 +12800,13 @@
    },
    "last": {
     "dec": 2.8461,
-    "edge": -6.0,
+    "edge": -5.0,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 34.0
     },
-    "ts": "2026-12-20T10:23"
+    "ts": "2026-12-20T13:59"
    },
    "pick": {
     "edgeFrom": "lean",
