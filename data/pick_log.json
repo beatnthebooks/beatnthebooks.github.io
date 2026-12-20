@@ -11968,14 +11968,14 @@
     "ts": "2026-12-08T16:40"
    },
    "last": {
-    "dec": 1.7151,
-    "edge": -4.2,
+    "dec": 1.6892,
+    "edge": -5.6,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 57.1
+     "cents": 58.0
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12007,13 +12007,13 @@
    },
    "last": {
     "dec": 1.8807,
-    "edge": -6.5,
+    "edge": -6.3,
     "point": -2.5,
     "price": {
      "book": "Polymarket",
      "cents": 51.9
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12282,13 +12282,14 @@
     "ts": "2026-12-09T19:49"
    },
    "last": {
-    "dec": 2.01,
-    "edge": -4.0,
-    "point": -7.0,
+    "dec": 1.8807,
+    "edge": -6.6,
+    "point": -6.5,
     "price": {
-     "odds": 101
+     "book": "Polymarket",
+     "cents": 51.9
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12444,13 +12445,13 @@
    },
    "last": {
     "dec": 2.6938,
-    "edge": -9.4,
+    "edge": -8.8,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 36.0
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12522,13 +12523,14 @@
     "ts": "2026-12-15T09:08"
    },
    "last": {
-    "dec": 1.8547,
-    "edge": -6.6,
-    "point": 4.5,
+    "dec": 1.9893,
+    "edge": -7.8,
+    "point": 3.5,
     "price": {
-     "odds": -117
+     "book": "Polymarket",
+     "cents": 49.0
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12563,13 +12565,13 @@
    },
    "last": {
     "dec": 7.9789,
-    "edge": 5.1,
+    "edge": 5.5,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 12.0
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12680,13 +12682,13 @@
    },
    "last": {
     "dec": 5.9981,
-    "edge": -2.7,
+    "edge": -3.3,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 16.0
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12718,13 +12720,13 @@
    },
    "last": {
     "dec": 1.9512,
-    "edge": -6.0,
+    "edge": -5.3,
     "point": 10.5,
     "price": {
      "book": "Polymarket",
      "cents": 50.0
     },
-    "ts": "2026-12-18T10:58"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12798,13 +12800,13 @@
    },
    "last": {
     "dec": 2.8461,
-    "edge": -7.0,
+    "edge": -6.0,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 34.0
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13181,6 +13183,49 @@
     "units": 0.25,
     "why": [
      "our model has them losing by 4.5; the line says losing by 7.5"
+    ]
+   }
+  }
+ },
+ "2026_16_CLE_BAL": {
+  "ml|home|": {
+   "first": {
+    "dec": 1.9324,
+    "edge": 2.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 50.0
+    },
+    "ts": "2026-12-20T10:23"
+   },
+   "last": {
+    "dec": 1.9324,
+    "edge": 2.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 50.0
+    },
+    "ts": "2026-12-20T10:23"
+   },
+   "pick": {
+    "edgeFrom": "gap",
+    "mk": "ml",
+    "model": 0.3,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "gap",
+     "lean"
+    ],
+    "suggested": false,
+    "text": "Ravens to win",
+    "units": 0.75,
+    "why": [
+     "2.6% cheaper than the sportsbooks\u2019 fair price",
+     "our model gives them 50% to win, the market 53%"
     ]
    }
   }
@@ -13636,7 +13681,7 @@
     "price": {
      "odds": -104
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T10:23"
    },
    "pick": {
     "edgeFrom": "spread",
