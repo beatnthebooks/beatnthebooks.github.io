@@ -12283,13 +12283,13 @@
    },
    "last": {
     "dec": 1.8807,
-    "edge": -6.6,
+    "edge": -6.3,
     "point": -6.5,
     "price": {
      "book": "Polymarket",
      "cents": 51.9
     },
-    "ts": "2026-12-20T13:59"
+    "ts": "2026-12-20T14:49"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12688,7 +12688,7 @@
      "book": "Polymarket",
      "cents": 16.0
     },
-    "ts": "2026-12-20T13:59"
+    "ts": "2026-12-20T14:49"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12726,7 +12726,7 @@
      "book": "Polymarket",
      "cents": 50.0
     },
-    "ts": "2026-12-20T13:59"
+    "ts": "2026-12-20T14:49"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12806,7 +12806,7 @@
      "book": "Polymarket",
      "cents": 34.0
     },
-    "ts": "2026-12-20T13:59"
+    "ts": "2026-12-20T14:49"
    },
    "pick": {
     "edgeFrom": "lean",
