@@ -12323,14 +12323,14 @@
     "ts": "2026-12-12T21:23"
    },
    "last": {
-    "dec": 2.8113,
-    "edge": -4.9,
+    "dec": 2.6938,
+    "edge": -3.0,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 34.0
+     "book": "Polymarket",
+     "cents": 36.0
     },
-    "ts": "2026-12-18T20:48"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -12364,14 +12364,14 @@
     "ts": "2026-12-15T09:08"
    },
    "last": {
-    "dec": 1.9324,
-    "edge": -6.7,
-    "point": 4.5,
+    "dec": 1.9512,
+    "edge": -5.4,
+    "point": 3.5,
     "price": {
-     "book": "Kalshi",
+     "book": "Polymarket",
      "cents": 50.0
     },
-    "ts": "2026-12-16T02:11"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12688,7 +12688,7 @@
      "book": "Polymarket",
      "cents": 16.0
     },
-    "ts": "2026-12-20T14:49"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12726,7 +12726,7 @@
      "book": "Polymarket",
      "cents": 50.0
     },
-    "ts": "2026-12-20T14:49"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13029,6 +13029,45 @@
      "our model gives them 56% to win, the market 58%"
     ]
    }
+  },
+  "ml|home|": {
+   "first": {
+    "dec": 2.6587,
+    "edge": 2.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 36.0
+    },
+    "ts": "2026-12-20T17:59"
+   },
+   "last": {
+    "dec": 2.6587,
+    "edge": 2.6,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 36.0
+    },
+    "ts": "2026-12-20T17:59"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 6.0,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Broncos to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 40% to win, the market 40%"
+    ]
+   }
   }
  },
  "2026_16_CAR_PIT": {
@@ -13122,14 +13161,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 4.7348,
-    "edge": -6.8,
+    "dec": 4.1255,
+    "edge": -2.0,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 20.0
+     "cents": 23.0
     },
-    "ts": "2026-12-19T17:36"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13283,13 +13322,13 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 1.9091,
-    "edge": -7.0,
+    "dec": 1.9524,
+    "edge": -6.8,
     "point": -4.5,
     "price": {
-     "odds": -110
+     "odds": -105
     },
-    "ts": "2026-12-19T14:38"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13323,14 +13362,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 3.1776,
-    "edge": -13.8,
+    "dec": 3.9562,
+    "edge": -11.9,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 30.0
+     "cents": 24.0
     },
-    "ts": "2026-12-17T15:33"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13361,13 +13400,13 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 1.9615,
-    "edge": -4.4,
-    "point": 6.5,
+    "dec": 1.9434,
+    "edge": -6.8,
+    "point": 8.5,
     "price": {
-     "odds": -104
+     "odds": -106
     },
-    "ts": "2026-12-17T15:33"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13479,14 +13518,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 2.0947,
-    "edge": -9.7,
+    "dec": 2.3423,
+    "edge": -4.4,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 46.0
+     "cents": 41.0
     },
-    "ts": "2026-12-17T15:33"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13675,13 +13714,13 @@
     "ts": "2026-12-17T20:21"
    },
    "last": {
-    "dec": 1.9615,
-    "edge": -6.3,
+    "dec": 1.9091,
+    "edge": -7.0,
     "point": 2.5,
     "price": {
-     "odds": -104
+     "odds": -110
     },
-    "ts": "2026-12-20T10:23"
+    "ts": "2026-12-20T17:59"
    },
    "pick": {
     "edgeFrom": "spread",
