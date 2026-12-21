@@ -12682,13 +12682,13 @@
    },
    "last": {
     "dec": 5.9981,
-    "edge": 2.2,
+    "edge": -2.7,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 16.0
     },
-    "ts": "2026-12-20T19:59"
+    "ts": "2026-12-20T21:57"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -12726,7 +12726,7 @@
      "book": "Polymarket",
      "cents": 50.0
     },
-    "ts": "2026-12-20T19:59"
+    "ts": "2026-12-20T21:57"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -12757,13 +12757,13 @@
     "ts": "2026-12-20T19:59"
    },
    "last": {
-    "dec": 1.8403,
-    "edge": 5.2,
-    "point": 37.5,
+    "dec": 1.9709,
+    "edge": 6.1,
+    "point": 36.5,
     "price": {
-     "odds": -119
+     "odds": -103
     },
-    "ts": "2026-12-20T19:59"
+    "ts": "2026-12-20T21:57"
    },
    "pick": {
     "edgeFrom": "wind",
@@ -13357,13 +13357,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 1.9524,
-    "edge": -6.8,
+    "dec": 1.9697,
+    "edge": -5.5,
     "point": -4.5,
     "price": {
-     "odds": -105
+     "book": "Kalshi",
+     "cents": 49.0
     },
-    "ts": "2026-12-20T19:59"
+    "ts": "2026-12-20T21:57"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13397,14 +13398,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 3.9562,
-    "edge": -6.5,
+    "dec": 4.0173,
+    "edge": -5.5,
     "point": null,
     "price": {
-     "book": "Kalshi",
+     "book": "Polymarket",
      "cents": 24.0
     },
-    "ts": "2026-12-20T19:59"
+    "ts": "2026-12-20T21:57"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13670,14 +13671,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 2.8113,
-    "edge": 2.9,
+    "dec": 2.4272,
+    "edge": -1.6,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 34.0
+     "book": "Polymarket",
+     "cents": 40.0
     },
-    "ts": "2026-12-20T02:47"
+    "ts": "2026-12-20T21:57"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13749,13 +13750,14 @@
     "ts": "2026-12-17T20:21"
    },
    "last": {
-    "dec": 1.9091,
-    "edge": -7.0,
+    "dec": 1.9146,
+    "edge": -7.1,
     "point": 2.5,
     "price": {
-     "odds": -110
+     "book": "Polymarket",
+     "cents": 51.0
     },
-    "ts": "2026-12-20T17:59"
+    "ts": "2026-12-20T21:57"
    },
    "pick": {
     "edgeFrom": "spread",
