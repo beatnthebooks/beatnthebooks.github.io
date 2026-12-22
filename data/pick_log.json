@@ -13199,13 +13199,13 @@
    },
    "last": {
     "dec": 3.8554,
-    "edge": -3.4,
+    "edge": -2.6,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 25.0
     },
-    "ts": "2026-12-21T21:56"
+    "ts": "2026-12-22T03:38"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13360,13 +13360,13 @@
    },
    "last": {
     "dec": 1.8965,
-    "edge": -8.4,
+    "edge": -8.0,
     "point": -3.5,
     "price": {
      "book": "Kalshi",
      "cents": 51.0
     },
-    "ts": "2026-12-21T21:56"
+    "ts": "2026-12-22T03:38"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13400,14 +13400,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 3.8005,
-    "edge": -9.4,
+    "dec": 3.7126,
+    "edge": -10.1,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 25.0
+     "book": "Polymarket",
+     "cents": 26.0
     },
-    "ts": "2026-12-21T21:56"
+    "ts": "2026-12-22T03:38"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13715,13 +13715,13 @@
    },
    "last": {
     "dec": 2.3129,
-    "edge": -4.3,
+    "edge": -4.9,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 42.0
     },
-    "ts": "2026-12-21T21:56"
+    "ts": "2026-12-22T03:38"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13752,14 +13752,14 @@
     "ts": "2026-12-17T20:21"
    },
    "last": {
-    "dec": 1.9146,
-    "edge": -7.1,
+    "dec": 2.075,
+    "edge": -3.4,
     "point": 2.5,
     "price": {
      "book": "Polymarket",
-     "cents": 51.0
+     "cents": 46.9
     },
-    "ts": "2026-12-20T21:57"
+    "ts": "2026-12-22T03:38"
    },
    "pick": {
     "edgeFrom": "spread",
