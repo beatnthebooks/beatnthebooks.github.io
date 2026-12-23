@@ -13205,7 +13205,7 @@
      "book": "Kalshi",
      "cents": 24.0
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13359,14 +13359,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 1.8965,
-    "edge": -8.0,
+    "dec": 1.9697,
+    "edge": -4.9,
     "point": -3.5,
     "price": {
      "book": "Kalshi",
-     "cents": 51.0
+     "cents": 49.0
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13407,7 +13407,7 @@
      "book": "Polymarket",
      "cents": 25.0
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13539,6 +13539,45 @@
     "units": 0.5,
     "why": [
      "4.1% cheaper than the sportsbooks\u2019 fair price"
+    ]
+   }
+  },
+  "spread|home|-3.5": {
+   "first": {
+    "dec": 1.9893,
+    "edge": -3.1,
+    "point": -3.5,
+    "price": {
+     "book": "Polymarket",
+     "cents": 49.0
+    },
+    "ts": "2026-12-22T18:50"
+   },
+   "last": {
+    "dec": 1.9893,
+    "edge": -3.1,
+    "point": -3.5,
+    "price": {
+     "book": "Polymarket",
+     "cents": 49.0
+    },
+    "ts": "2026-12-22T18:50"
+   },
+   "pick": {
+    "edgeFrom": "spread",
+    "mk": "spread",
+    "model": 6.8,
+    "point": -3.5,
+    "rec": "spread",
+    "side": "home",
+    "src": [
+     "spread"
+    ],
+    "suggested": true,
+    "text": "Seahawks -3.5",
+    "units": 0.25,
+    "why": [
+     "our model has them winning by 6.1; the line says winning by 3.5"
     ]
    }
   }
@@ -13721,7 +13760,7 @@
      "book": "Polymarket",
      "cents": 42.0
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13753,13 +13792,13 @@
    },
    "last": {
     "dec": 2.075,
-    "edge": -3.2,
+    "edge": -3.4,
     "point": 2.5,
     "price": {
      "book": "Polymarket",
      "cents": 46.9
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13835,13 +13874,13 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 5.1,
-    "edge": -7.7,
+    "dec": 4.44,
+    "edge": -8.8,
     "point": null,
     "price": {
-     "odds": 410
+     "odds": 344
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13900,6 +13939,45 @@
   }
  },
  "2026_17_LV_ARI": {
+  "ml|home|": {
+   "first": {
+    "dec": 2.4591,
+    "edge": -6.1,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 39.0
+    },
+    "ts": "2026-12-22T18:50"
+   },
+   "last": {
+    "dec": 2.4591,
+    "edge": -6.1,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 39.0
+    },
+    "ts": "2026-12-22T18:50"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 10.0,
+    "point": null,
+    "rec": "ml",
+    "side": "home",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Cardinals to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 52% to win, the market 39%"
+    ]
+   }
+  },
   "spread|home|3": {
    "first": {
     "dec": 1.9524,
@@ -13911,13 +13989,13 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 1.9524,
-    "edge": -7.0,
+    "dec": 1.9091,
+    "edge": -9.0,
     "point": 3.0,
     "price": {
-     "odds": -105
+     "odds": -110
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14030,13 +14108,13 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 1.9091,
-    "edge": -7.0,
+    "dec": 1.9615,
+    "edge": -5.9,
     "point": 2.5,
     "price": {
-     "odds": -110
+     "odds": -104
     },
-    "ts": "2026-12-22T12:23"
+    "ts": "2026-12-22T18:50"
    },
    "pick": {
     "edgeFrom": "spread",
