@@ -13199,13 +13199,13 @@
    },
    "last": {
     "dec": 4.1887,
-    "edge": -3.7,
+    "edge": -5.3,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 23.0
     },
-    "ts": "2026-12-24T11:58"
+    "ts": "2026-12-24T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13385,6 +13385,41 @@
      "our model has them winning by 8.3; the line says winning by 4.5"
     ]
    }
+  },
+  "total|under|47.5": {
+   "first": {
+    "dec": 1.9615,
+    "edge": 6.0,
+    "point": 47.5,
+    "price": {
+     "odds": -104
+    },
+    "ts": "2026-12-24T16:25"
+   },
+   "last": {
+    "dec": 1.9615,
+    "edge": 6.0,
+    "point": 47.5,
+    "price": {
+     "odds": -104
+    },
+    "ts": "2026-12-24T16:25"
+   },
+   "pick": {
+    "edgeFrom": "wind",
+    "mk": "total",
+    "point": 47.5,
+    "side": "under",
+    "src": [
+     "wind"
+    ],
+    "suggested": false,
+    "text": "Under 47.5",
+    "units": 1.5,
+    "why": [
+     "13 mph wind forecast"
+    ]
+   }
   }
  },
  "2026_16_HOU_PHI": {
@@ -13483,7 +13518,7 @@
      "book": "Kalshi",
      "cents": 50.0
     },
-    "ts": "2026-12-24T11:58"
+    "ts": "2026-12-24T16:25"
    },
    "pick": {
     "edgeFrom": "wind",
@@ -13798,7 +13833,7 @@
      "book": "Polymarket",
      "cents": 41.0
     },
-    "ts": "2026-12-24T11:58"
+    "ts": "2026-12-24T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13954,14 +13989,14 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 4.5124,
-    "edge": -7.3,
+    "dec": 4.3101,
+    "edge": -11.5,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 21.0
+     "cents": 22.0
     },
-    "ts": "2026-12-24T11:58"
+    "ts": "2026-12-24T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14032,14 +14067,14 @@
     "ts": "2026-12-22T18:50"
    },
    "last": {
-    "dec": 2.5885,
-    "edge": -1.2,
+    "dec": 2.5221,
+    "edge": -3.8,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 37.0
+     "cents": 38.0
     },
-    "ts": "2026-12-24T11:58"
+    "ts": "2026-12-24T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14070,13 +14105,13 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 1.9174,
-    "edge": -8.6,
+    "dec": 1.9091,
+    "edge": -9.0,
     "point": 3.0,
     "price": {
-     "odds": -109
+     "odds": -110
     },
-    "ts": "2026-12-24T11:58"
+    "ts": "2026-12-24T16:25"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14238,7 +14273,7 @@
     "price": {
      "odds": -104
     },
-    "ts": "2026-12-24T11:58"
+    "ts": "2026-12-24T16:25"
    },
    "pick": {
     "edgeFrom": "spread",
