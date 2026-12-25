@@ -13198,14 +13198,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 4.1887,
-    "edge": -7.3,
+    "dec": 4.3101,
+    "edge": -5.4,
     "point": null,
     "price": {
-     "book": "Polymarket",
-     "cents": 23.0
+     "book": "Kalshi",
+     "cents": 22.0
     },
-    "ts": "2026-12-25T11:58"
+    "ts": "2026-12-25T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13283,7 +13283,7 @@
      "book": "Polymarket",
      "cents": 39.1
     },
-    "ts": "2026-12-25T11:58"
+    "ts": "2026-12-25T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13810,6 +13810,43 @@
      "3.7% cheaper than the sportsbooks\u2019 fair price"
     ]
    }
+  },
+  "spread|away|-3": {
+   "first": {
+    "dec": 1.9434,
+    "edge": -6.6,
+    "point": -3.0,
+    "price": {
+     "odds": -106
+    },
+    "ts": "2026-12-25T16:25"
+   },
+   "last": {
+    "dec": 1.9434,
+    "edge": -6.6,
+    "point": -3.0,
+    "price": {
+     "odds": -106
+    },
+    "ts": "2026-12-25T16:25"
+   },
+   "pick": {
+    "edgeFrom": "spread",
+    "mk": "spread",
+    "model": 5.8,
+    "point": -3.0,
+    "rec": "spread",
+    "side": "away",
+    "src": [
+     "spread"
+    ],
+    "suggested": true,
+    "text": "49ers -3",
+    "units": 0.25,
+    "why": [
+     "our model has them winning by 6.1; the line says winning by 3"
+    ]
+   }
   }
  },
  "2026_16_TB_ATL": {
@@ -13873,7 +13910,7 @@
      "book": "Polymarket",
      "cents": 41.0
     },
-    "ts": "2026-12-25T11:58"
+    "ts": "2026-12-25T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14036,7 +14073,7 @@
      "book": "Kalshi",
      "cents": 21.0
     },
-    "ts": "2026-12-25T11:58"
+    "ts": "2026-12-25T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14114,7 +14151,7 @@
      "book": "Kalshi",
      "cents": 39.0
     },
-    "ts": "2026-12-25T11:58"
+    "ts": "2026-12-25T16:25"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14151,7 +14188,7 @@
     "price": {
      "odds": -110
     },
-    "ts": "2026-12-25T11:58"
+    "ts": "2026-12-25T16:25"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14313,7 +14350,7 @@
     "price": {
      "odds": -104
     },
-    "ts": "2026-12-25T11:58"
+    "ts": "2026-12-25T16:25"
    },
    "pick": {
     "edgeFrom": "spread",
