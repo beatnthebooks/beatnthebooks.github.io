@@ -13277,14 +13277,14 @@
     "ts": "2026-12-25T11:58"
    },
    "last": {
-    "dec": 2.3701,
-    "edge": -8.3,
+    "dec": 2.3129,
+    "edge": -6.2,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 41.0
+     "cents": 42.0
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13342,6 +13342,43 @@
     "why": [
      "2.6% cheaper than the sportsbooks\u2019 fair price",
      "our model gives them 50% to win, the market 53%"
+    ]
+   }
+  },
+  "spread|away|3": {
+   "first": {
+    "dec": 1.9174,
+    "edge": -5.2,
+    "point": 3.0,
+    "price": {
+     "odds": -109
+    },
+    "ts": "2026-12-27T11:32"
+   },
+   "last": {
+    "dec": 1.9174,
+    "edge": -5.2,
+    "point": 3.0,
+    "price": {
+     "odds": -109
+    },
+    "ts": "2026-12-27T11:32"
+   },
+   "pick": {
+    "edgeFrom": "spread",
+    "mk": "spread",
+    "model": 5.1,
+    "point": 3.0,
+    "rec": "spread",
+    "side": "away",
+    "src": [
+     "spread"
+    ],
+    "suggested": true,
+    "text": "Browns +3",
+    "units": 0.25,
+    "why": [
+     "our model has them winning by 0.4; the line says losing by 3"
     ]
    }
   }
@@ -13787,14 +13824,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 2.0274,
-    "edge": -6.2,
+    "dec": 1.9512,
+    "edge": -5.8,
     "point": 2.5,
     "price": {
      "book": "Polymarket",
-     "cents": 48.1
+     "cents": 50.0
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13985,13 +14022,13 @@
    },
    "last": {
     "dec": 2.3701,
-    "edge": -7.2,
+    "edge": -5.1,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 41.0
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14105,12 +14142,12 @@
    },
    "last": {
     "dec": 1.9615,
-    "edge": -8.2,
+    "edge": -6.8,
     "point": -7.0,
     "price": {
      "odds": -104
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14186,14 +14223,14 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 4.5791,
-    "edge": -7.7,
+    "dec": 4.5124,
+    "edge": -6.8,
     "point": null,
     "price": {
-     "book": "Polymarket",
+     "book": "Kalshi",
      "cents": 21.0
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14264,14 +14301,14 @@
     "ts": "2026-12-22T18:50"
    },
    "last": {
-    "dec": 2.4591,
-    "edge": -7.6,
+    "dec": 2.5221,
+    "edge": -1.5,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 39.0
+     "cents": 38.0
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14303,12 +14340,12 @@
    },
    "last": {
     "dec": 1.9174,
-    "edge": -10.1,
+    "edge": -6.8,
     "point": 3.0,
     "price": {
      "odds": -109
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14464,13 +14501,13 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 1.9615,
-    "edge": -7.3,
+    "dec": 1.9009,
+    "edge": -6.8,
     "point": 2.5,
     "price": {
-     "odds": -104
+     "odds": -111
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T11:32"
    },
    "pick": {
     "edgeFrom": "spread",
