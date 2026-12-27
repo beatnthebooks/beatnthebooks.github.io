@@ -13278,13 +13278,13 @@
    },
    "last": {
     "dec": 2.4272,
-    "edge": -5.0,
+    "edge": -3.6,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 40.0
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13708,14 +13708,14 @@
     "ts": "2026-12-16T02:11"
    },
    "last": {
-    "dec": 2.2653,
-    "edge": -3.5,
+    "dec": 2.2364,
+    "edge": -3.4,
     "point": null,
     "price": {
-     "book": "Polymarket",
-     "cents": 42.9
+     "book": "Kalshi",
+     "cents": 43.0
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13747,13 +13747,13 @@
    },
    "last": {
     "dec": 1.9697,
-    "edge": -6.1,
+    "edge": -4.9,
     "point": 2.5,
     "price": {
      "book": "Kalshi",
      "cents": 49.0
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -13950,7 +13950,7 @@
      "book": "Polymarket",
      "cents": 41.0
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -13982,12 +13982,12 @@
    },
    "last": {
     "dec": 1.8929,
-    "edge": -6.7,
+    "edge": -5.9,
     "point": 3.0,
     "price": {
      "odds": -112
     },
-    "ts": "2026-12-24T03:33"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14113,7 +14113,7 @@
      "book": "Kalshi",
      "cents": 21.0
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14191,7 +14191,7 @@
      "book": "Kalshi",
      "cents": 39.0
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14228,7 +14228,7 @@
     "price": {
      "odds": -109
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14390,7 +14390,7 @@
     "price": {
      "odds": -104
     },
-    "ts": "2026-12-26T15:07"
+    "ts": "2026-12-26T20:58"
    },
    "pick": {
     "edgeFrom": "spread",
