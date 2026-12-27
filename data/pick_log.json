@@ -14021,14 +14021,14 @@
     "ts": "2026-12-20T02:47"
    },
    "last": {
-    "dec": 2.3701,
-    "edge": -5.1,
+    "dec": 2.2653,
+    "edge": -3.7,
     "point": null,
     "price": {
      "book": "Polymarket",
-     "cents": 41.0
+     "cents": 42.9
     },
-    "ts": "2026-12-27T11:32"
+    "ts": "2026-12-27T14:37"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14059,13 +14059,14 @@
     "ts": "2026-12-17T20:21"
    },
    "last": {
-    "dec": 1.8929,
-    "edge": -7.8,
-    "point": 3.0,
+    "dec": 1.9893,
+    "edge": -4.5,
+    "point": 2.5,
     "price": {
-     "odds": -112
+     "book": "Polymarket",
+     "cents": 49.0
     },
-    "ts": "2026-12-27T03:47"
+    "ts": "2026-12-27T14:37"
    },
    "pick": {
     "edgeFrom": "spread",
