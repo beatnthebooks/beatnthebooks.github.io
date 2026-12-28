@@ -14224,14 +14224,14 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 4.5124,
-    "edge": -6.8,
+    "dec": 4.3101,
+    "edge": -9.8,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 21.0
+     "cents": 22.0
     },
-    "ts": "2026-12-27T11:32"
+    "ts": "2026-12-27T20:50"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14302,14 +14302,14 @@
     "ts": "2026-12-22T18:50"
    },
    "last": {
-    "dec": 2.5221,
-    "edge": -1.5,
+    "dec": 3.1776,
+    "edge": -6.2,
     "point": null,
     "price": {
      "book": "Kalshi",
-     "cents": 38.0
+     "cents": 30.0
     },
-    "ts": "2026-12-27T11:32"
+    "ts": "2026-12-27T20:50"
    },
    "pick": {
     "edgeFrom": "lean",
