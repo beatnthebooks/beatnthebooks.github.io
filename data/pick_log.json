@@ -14224,14 +14224,14 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 3.9562,
-    "edge": -3.5,
+    "dec": 4.0173,
+    "edge": -6.9,
     "point": null,
     "price": {
-     "book": "Kalshi",
+     "book": "Polymarket",
      "cents": 24.0
     },
-    "ts": "2026-12-28T23:02"
+    "ts": "2026-12-29T13:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14302,14 +14302,14 @@
     "ts": "2026-12-22T18:50"
    },
    "last": {
-    "dec": 3.2174,
-    "edge": -5.0,
+    "dec": 3.1776,
+    "edge": -9.9,
     "point": null,
     "price": {
-     "book": "Polymarket",
+     "book": "Kalshi",
      "cents": 30.0
     },
-    "ts": "2026-12-28T23:02"
+    "ts": "2026-12-29T13:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14340,14 +14340,14 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 1.8965,
-    "edge": -7.8,
+    "dec": 1.9146,
+    "edge": -7.6,
     "point": 5.5,
     "price": {
-     "book": "Kalshi",
+     "book": "Polymarket",
      "cents": 51.0
     },
-    "ts": "2026-12-28T23:02"
+    "ts": "2026-12-29T13:16"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14465,14 +14465,14 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 2.3423,
-    "edge": -6.6,
+    "dec": 2.5509,
+    "edge": -7.3,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 41.0
+     "book": "Polymarket",
+     "cents": 38.0
     },
-    "ts": "2026-12-28T23:02"
+    "ts": "2026-12-29T13:16"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14527,6 +14527,47 @@
     "units": 0.25,
     "why": [
      "our model has them winning by 1.2; the line says losing by 2.5"
+    ]
+   }
+  }
+ },
+ "2026_17_PHI_SF": {
+  "ml|away|": {
+   "first": {
+    "dec": 11.9503,
+    "edge": -3.3,
+    "point": null,
+    "price": {
+     "book": "Polymarket",
+     "cents": 8.0
+    },
+    "ts": "2026-12-29T13:16"
+   },
+   "last": {
+    "dec": 11.9503,
+    "edge": -3.3,
+    "point": null,
+    "price": {
+     "book": "Polymarket",
+     "cents": 8.0
+    },
+    "ts": "2026-12-29T13:16"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 9.7,
+    "point": null,
+    "rec": "ml",
+    "side": "away",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Eagles to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 10% to win, the market 8%"
     ]
    }
   }
