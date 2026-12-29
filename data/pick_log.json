@@ -14225,13 +14225,13 @@
    },
    "last": {
     "dec": 3.9562,
-    "edge": -3.0,
+    "edge": -3.5,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 24.0
     },
-    "ts": "2026-12-28T15:44"
+    "ts": "2026-12-28T22:39"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14303,13 +14303,13 @@
    },
    "last": {
     "dec": 3.2174,
-    "edge": -6.0,
+    "edge": -5.0,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 30.0
     },
-    "ts": "2026-12-28T15:44"
+    "ts": "2026-12-28T22:39"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14341,13 +14341,13 @@
    },
    "last": {
     "dec": 1.8965,
-    "edge": -8.6,
+    "edge": -7.8,
     "point": 5.5,
     "price": {
      "book": "Kalshi",
      "cents": 51.0
     },
-    "ts": "2026-12-28T15:44"
+    "ts": "2026-12-28T22:39"
    },
    "pick": {
     "edgeFrom": "spread",
