@@ -14144,13 +14144,13 @@
    },
    "last": {
     "dec": 5.6457,
-    "edge": -2.3,
+    "edge": -2.5,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 17.0
     },
-    "ts": "2026-12-30T19:23"
+    "ts": "2026-12-31T03:54"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -14351,7 +14351,7 @@
      "book": "Polymarket",
      "cents": 32.1
     },
-    "ts": "2026-12-30T19:23"
+    "ts": "2026-12-31T03:54"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14461,13 +14461,13 @@
    },
    "last": {
     "dec": 4.3101,
-    "edge": -2.5,
+    "edge": -4.0,
     "point": null,
     "price": {
      "book": "Kalshi",
      "cents": 22.0
     },
-    "ts": "2026-12-30T19:23"
+    "ts": "2026-12-31T03:54"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14539,13 +14539,13 @@
    },
    "last": {
     "dec": 3.2174,
-    "edge": -7.1,
+    "edge": -8.1,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 30.0
     },
-    "ts": "2026-12-30T19:23"
+    "ts": "2026-12-31T03:54"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14576,14 +14576,13 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 1.9512,
-    "edge": -5.6,
-    "point": 5.5,
+    "dec": 1.8929,
+    "edge": -6.7,
+    "point": 6.0,
     "price": {
-     "book": "Polymarket",
-     "cents": 50.0
+     "odds": -112
     },
-    "ts": "2026-12-30T19:23"
+    "ts": "2026-12-31T03:54"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14701,14 +14700,14 @@
     "ts": "2026-12-22T12:23"
    },
    "last": {
-    "dec": 2.3423,
-    "edge": -4.7,
+    "dec": 2.3129,
+    "edge": -5.9,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 41.0
+     "book": "Polymarket",
+     "cents": 42.0
     },
-    "ts": "2026-12-30T19:23"
+    "ts": "2026-12-31T03:54"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14787,7 +14786,7 @@
      "book": "Polymarket",
      "cents": 8.0
     },
-    "ts": "2026-12-30T19:23"
+    "ts": "2026-12-31T03:54"
    },
    "pick": {
     "edgeFrom": "lean",
