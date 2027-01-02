@@ -14269,7 +14269,7 @@
      "book": "Polymarket",
      "cents": 9.0
     },
-    "ts": "2027-01-01T19:44"
+    "ts": "2027-01-02T03:41"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -14448,6 +14448,47 @@
    }
   }
  },
+ "2026_17_IND_CLE": {
+  "ml|away|": {
+   "first": {
+    "dec": 3.5236,
+    "edge": -3.0,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 27.0
+    },
+    "ts": "2027-01-02T03:41"
+   },
+   "last": {
+    "dec": 3.5236,
+    "edge": -3.0,
+    "point": null,
+    "price": {
+     "book": "Kalshi",
+     "cents": 27.0
+    },
+    "ts": "2027-01-02T03:41"
+   },
+   "pick": {
+    "edgeFrom": "lean",
+    "mk": "ml",
+    "model": 9.0,
+    "point": null,
+    "rec": "ml",
+    "side": "away",
+    "src": [
+     "lean"
+    ],
+    "suggested": true,
+    "text": "Colts to win",
+    "units": 0.25,
+    "why": [
+     "our model gives them 34% to win, the market 29%"
+    ]
+   }
+  }
+ },
  "2026_17_KC_LAC": {
   "ml|home|": {
    "first": {
@@ -14461,13 +14502,13 @@
    },
    "last": {
     "dec": 4.1887,
-    "edge": -2.9,
+    "edge": -2.7,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 23.0
     },
-    "ts": "2027-01-01T19:44"
+    "ts": "2027-01-02T03:41"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14545,7 +14586,7 @@
      "book": "Kalshi",
      "cents": 31.0
     },
-    "ts": "2027-01-01T19:44"
+    "ts": "2027-01-02T03:41"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14583,7 +14624,7 @@
      "book": "Polymarket",
      "cents": 49.0
     },
-    "ts": "2027-01-01T19:44"
+    "ts": "2027-01-02T03:41"
    },
    "pick": {
     "edgeFrom": "spread",
@@ -14617,14 +14658,14 @@
     "ts": "2026-12-23T03:15"
    },
    "last": {
-    "dec": 2.8113,
-    "edge": 2.1,
+    "dec": 2.7699,
+    "edge": -2.9,
     "point": null,
     "price": {
-     "book": "Kalshi",
-     "cents": 34.0
+     "book": "Polymarket",
+     "cents": 35.0
     },
-    "ts": "2026-12-23T03:15"
+    "ts": "2027-01-02T03:41"
    },
    "pick": {
     "edgeFrom": "gap",
@@ -14702,13 +14743,13 @@
    },
    "last": {
     "dec": 2.3129,
-    "edge": -6.1,
+    "edge": -6.2,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 42.0
     },
-    "ts": "2027-01-01T19:44"
+    "ts": "2027-01-02T03:41"
    },
    "pick": {
     "edgeFrom": "lean",
@@ -14780,13 +14821,13 @@
    },
    "last": {
     "dec": 11.9503,
-    "edge": 5.3,
+    "edge": 9.9,
     "point": null,
     "price": {
      "book": "Polymarket",
      "cents": 8.0
     },
-    "ts": "2027-01-01T04:22"
+    "ts": "2027-01-02T03:41"
    },
    "pick": {
     "edgeFrom": "lean",
